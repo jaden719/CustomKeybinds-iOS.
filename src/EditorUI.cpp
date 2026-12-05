@@ -280,11 +280,15 @@ struct $modify(EditorUI) {
     bool isTopLevel() {
         if (CCIMEDispatcher::sharedDispatcher()->hasDelegate()) return false;
 
+#ifndef GEODE_IS_IOS
         if (auto handler = static_cast<CCKeyboardHandler*>(CCKeyboardDispatcher::get()->m_pDelegates->lastObject())) {
             // fix the pointer for comparison
             return static_cast<CCKeyboardDelegate*>(this) == handler->m_pDelegate;
         }
+#endif
 
+        // The iOS keyboard dispatcher does not expose its delegate stack.
+        // The IME check above still prevents keybinds from interfering with text input.
         return true;
     }
 
