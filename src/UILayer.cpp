@@ -327,6 +327,7 @@ struct $modify(UILayer) {
         );
     }
 
+#ifndef GEODE_IS_IOS
     static inline bool allowKeyDownThrough = false;
     void handleKeypress(cocos2d::enumKeyCodes key, bool down, double timestamp) {
         if (key == enumKeyCodes::KEY_Escape || allowKeyDownThrough) {
@@ -334,4 +335,5 @@ struct $modify(UILayer) {
             allowKeyDownThrough = false;
         }
     }
+#endif
 };
