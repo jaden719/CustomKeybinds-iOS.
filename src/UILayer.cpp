@@ -327,8 +327,10 @@ struct $modify(UILayer) {
         );
     }
 
-#ifndef GEODE_IS_IOS
+    // Shared by the key forwarding path on every platform.
     static inline bool allowKeyDownThrough = false;
+
+#ifndef GEODE_IS_IOS
     void handleKeypress(cocos2d::enumKeyCodes key, bool down, double timestamp) {
         if (key == enumKeyCodes::KEY_Escape || allowKeyDownThrough) {
             UILayer::handleKeypress(key, down, timestamp);
