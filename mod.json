@@ -1,10 +1,10 @@
 {
-	"geode": "5.9.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
 	"version": "v2.2.2",
 	"id": "geode.custom-keybinds",
@@ -26,7 +26,13 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/jump-p1",
-			"default": ["Space", "W", "Controller_A", "Controller_Up", "Controller_RB"],
+			"default": [
+				"Space",
+				"W",
+				"Controller_A",
+				"Controller_Up",
+				"Controller_RB"
+			],
 			"priority": -2
 		},
 		"jump-p2": {
@@ -35,7 +41,11 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/jump-p2",
-			"default": ["Up", "Controller_LB", "Controller2_A"],
+			"default": [
+				"Up",
+				"Controller_LB",
+				"Controller2_A"
+			],
 			"priority": -2
 		},
 		"move-left-p1": {
@@ -44,7 +54,11 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/move-left-p1",
-			"default": ["A", "Controller_Left", "Controller_LTHUMBSTICK_LEFT"],
+			"default": [
+				"A",
+				"Controller_Left",
+				"Controller_LTHUMBSTICK_LEFT"
+			],
 			"priority": -1
 		},
 		"move-right-p1": {
@@ -53,7 +67,11 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/move-right-p1",
-			"default": ["D", "Controller_Right", "Controller_LTHUMBSTICK_RIGHT"],
+			"default": [
+				"D",
+				"Controller_Right",
+				"Controller_LTHUMBSTICK_RIGHT"
+			],
 			"priority": -1
 		},
 		"move-left-p2": {
@@ -62,7 +80,11 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/move-left-p2",
-			"default": ["Left", "Controller_RTHUMBSTICK_LEFT", "Controller2_LTHUMBSTICK_LEFT"],
+			"default": [
+				"Left",
+				"Controller_RTHUMBSTICK_LEFT",
+				"Controller2_LTHUMBSTICK_LEFT"
+			],
 			"priority": -1
 		},
 		"move-right-p2": {
@@ -71,7 +93,11 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/move-right-p2",
-			"default": ["Right", "Controller_RTHUMBSTICK_RIGHT", "Controller2_LTHUMBSTICK_RIGHT"],
+			"default": [
+				"Right",
+				"Controller_RTHUMBSTICK_RIGHT",
+				"Controller2_LTHUMBSTICK_RIGHT"
+			],
 			"priority": -1
 		},
 		"place-checkpoint": {
@@ -80,7 +106,10 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/place-checkpoint",
-			"default": ["Z", "Controller_X"]
+			"default": [
+				"Z",
+				"Controller_X"
+			]
 		},
 		"delete-checkpoint": {
 			"name": "Delete Checkpoint",
@@ -88,7 +117,10 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/delete-checkpoint",
-			"default": ["X", "Controller_B"]
+			"default": [
+				"X",
+				"Controller_B"
+			]
 		},
 		"pause-level": {
 			"name": "Pause Level",
@@ -96,7 +128,10 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/pause-level",
-			"default": ["Controller_Start", "Controller2_Start"]
+			"default": [
+				"Controller_Start",
+				"Controller2_Start"
+			]
 		},
 		"toggle-hitboxes": {
 			"name": "Toggle hitboxes",
@@ -123,8 +158,14 @@
 			"default": {
 				"win": "Ctrl+R",
 				"android": "Ctrl+R",
-				"mac": ["Cmd+R", "Ctrl+R"],
-				"ios": ["Cmd+R", "Ctrl+R"]
+				"mac": [
+					"Cmd+R",
+					"Ctrl+R"
+				],
+				"ios": [
+					"Cmd+R",
+					"Ctrl+R"
+				]
 			}
 		},
 		"practice-level": {
@@ -141,7 +182,10 @@
 			"type": "keybind",
 			"category": "gameplay",
 			"migrate-from": "robtop.geometry-dash/unpause-level",
-			"default": ["Space", "Controller_Start"]
+			"default": [
+				"Space",
+				"Controller_Start"
+			]
 		},
 		"exit-level": {
 			"name": "Exit Level",
@@ -218,7 +262,10 @@
 			"type": "keybind",
 			"category": "editor",
 			"migrate-from": "robtop.geometry-dash/delete",
-			"default": ["Delete", "Backspace"]
+			"default": [
+				"Delete",
+				"Backspace"
+			]
 		},
 		"undo": {
 			"name": "Undo",
@@ -229,8 +276,14 @@
 			"default": {
 				"win": "Ctrl+Z",
 				"android": "Ctrl+Z",
-				"mac": ["Cmd+Z", "Ctrl+Z"],
-				"ios": ["Cmd+Z", "Ctrl+Z"]
+				"mac": [
+					"Cmd+Z",
+					"Ctrl+Z"
+				],
+				"ios": [
+					"Cmd+Z",
+					"Ctrl+Z"
+				]
 			}
 		},
 		"redo": {
@@ -242,8 +295,14 @@
 			"default": {
 				"win": "Ctrl+Shift+Z",
 				"android": "Ctrl+Shift+Z",
-				"mac": ["Cmd+Shift+Z", "Ctrl+Shift+Z"],
-				"ios": ["Cmd+Shift+Z", "Ctrl+Shift+Z"]
+				"mac": [
+					"Cmd+Shift+Z",
+					"Ctrl+Shift+Z"
+				],
+				"ios": [
+					"Cmd+Shift+Z",
+					"Ctrl+Shift+Z"
+				]
 			}
 		},
 		"deselect-all": {
@@ -263,8 +322,14 @@
 			"default": {
 				"win": "Ctrl+C",
 				"android": "Ctrl+C",
-				"mac": ["Cmd+C", "Ctrl+C"],
-				"ios": ["Cmd+C", "Ctrl+C"]
+				"mac": [
+					"Cmd+C",
+					"Ctrl+C"
+				],
+				"ios": [
+					"Cmd+C",
+					"Ctrl+C"
+				]
 			}
 		},
 		"paste": {
@@ -276,8 +341,14 @@
 			"default": {
 				"win": "Ctrl+V",
 				"android": "Ctrl+V",
-				"mac": ["Cmd+V", "Ctrl+V"],
-				"ios": ["Cmd+V", "Ctrl+V"]
+				"mac": [
+					"Cmd+V",
+					"Ctrl+V"
+				],
+				"ios": [
+					"Cmd+V",
+					"Ctrl+V"
+				]
 			}
 		},
 		"copy-paste": {
@@ -289,8 +360,14 @@
 			"default": {
 				"win": "Ctrl+D",
 				"android": "Ctrl+D",
-				"mac": ["Cmd+D", "Ctrl+D"],
-				"ios": ["Cmd+D", "Ctrl+D"]
+				"mac": [
+					"Cmd+D",
+					"Ctrl+D"
+				],
+				"ios": [
+					"Cmd+D",
+					"Ctrl+D"
+				]
 			}
 		},
 		"toggle-rotate": {
@@ -310,8 +387,14 @@
 			"default": {
 				"win": "Ctrl+T",
 				"android": "Ctrl+T",
-				"mac": ["Cmd+T", "Ctrl+T"],
-				"ios": ["Cmd+T", "Ctrl+T"]
+				"mac": [
+					"Cmd+T",
+					"Ctrl+T"
+				],
+				"ios": [
+					"Cmd+T",
+					"Ctrl+T"
+				]
 			}
 		},
 		"toggle-free-move": {
@@ -344,7 +427,10 @@
 			"type": "keybind",
 			"category": "editor",
 			"migrate-from": "robtop.geometry-dash/playtest",
-			"default": ["Enter", "Controller_Start"]
+			"default": [
+				"Enter",
+				"Controller_Start"
+			]
 		},
 		"playback-music": {
 			"name": "Playback Music",
@@ -355,8 +441,14 @@
 			"default": {
 				"win": "Ctrl+Enter",
 				"android": "Ctrl+Enter",
-				"mac": ["Cmd+Enter", "Ctrl+Enter"],
-				"ios": ["Cmd+Enter", "Ctrl+Enter"]
+				"mac": [
+					"Cmd+Enter",
+					"Ctrl+Enter"
+				],
+				"ios": [
+					"Cmd+Enter",
+					"Ctrl+Enter"
+				]
 			}
 		},
 		"prev-build-tab": {
@@ -561,8 +653,14 @@
 			"default": {
 				"win": "Ctrl+Zero",
 				"android": "Ctrl+Zero",
-				"mac": ["Cmd+Zero", "Ctrl+Zero"],
-				"ios": ["Cmd+Zero", "Ctrl+Zero"]
+				"mac": [
+					"Cmd+Zero",
+					"Ctrl+Zero"
+				],
+				"ios": [
+					"Cmd+Zero",
+					"Ctrl+Zero"
+				]
 			}
 		},
 		"load-editor-position-0": {
@@ -582,8 +680,14 @@
 			"default": {
 				"win": "Ctrl+One",
 				"android": "Ctrl+One",
-				"mac": ["Cmd+One", "Ctrl+One"],
-				"ios": ["Cmd+One", "Ctrl+One"]
+				"mac": [
+					"Cmd+One",
+					"Ctrl+One"
+				],
+				"ios": [
+					"Cmd+One",
+					"Ctrl+One"
+				]
 			}
 		},
 		"load-editor-position-1": {
@@ -603,8 +707,14 @@
 			"default": {
 				"win": "Ctrl+Two",
 				"android": "Ctrl+Two",
-				"mac": ["Cmd+Two", "Ctrl+Two"],
-				"ios": ["Cmd+Two", "Ctrl+Two"]
+				"mac": [
+					"Cmd+Two",
+					"Ctrl+Two"
+				],
+				"ios": [
+					"Cmd+Two",
+					"Ctrl+Two"
+				]
 			}
 		},
 		"load-editor-position-2": {
@@ -624,8 +734,14 @@
 			"default": {
 				"win": "Ctrl+Three",
 				"android": "Ctrl+Three",
-				"mac": ["Cmd+Three", "Ctrl+Three"],
-				"ios": ["Cmd+Three", "Ctrl+Three"]
+				"mac": [
+					"Cmd+Three",
+					"Ctrl+Three"
+				],
+				"ios": [
+					"Cmd+Three",
+					"Ctrl+Three"
+				]
 			}
 		},
 		"load-editor-position-3": {
@@ -645,8 +761,14 @@
 			"default": {
 				"win": "Ctrl+Four",
 				"android": "Ctrl+Four",
-				"mac": ["Cmd+Four", "Ctrl+Four"],
-				"ios": ["Cmd+Four", "Ctrl+Four"]
+				"mac": [
+					"Cmd+Four",
+					"Ctrl+Four"
+				],
+				"ios": [
+					"Cmd+Four",
+					"Ctrl+Four"
+				]
 			}
 		},
 		"load-editor-position-4": {
@@ -666,8 +788,14 @@
 			"default": {
 				"win": "Ctrl+Five",
 				"android": "Ctrl+Five",
-				"mac": ["Cmd+Five", "Ctrl+Five"],
-				"ios": ["Cmd+Five", "Ctrl+Five"]
+				"mac": [
+					"Cmd+Five",
+					"Ctrl+Five"
+				],
+				"ios": [
+					"Cmd+Five",
+					"Ctrl+Five"
+				]
 			}
 		},
 		"load-editor-position-5": {
@@ -687,8 +815,14 @@
 			"default": {
 				"win": "Ctrl+Six",
 				"android": "Ctrl+Six",
-				"mac": ["Cmd+Six", "Ctrl+Six"],
-				"ios": ["Cmd+Six", "Ctrl+Six"]
+				"mac": [
+					"Cmd+Six",
+					"Ctrl+Six"
+				],
+				"ios": [
+					"Cmd+Six",
+					"Ctrl+Six"
+				]
 			}
 		},
 		"load-editor-position-6": {
@@ -708,8 +842,14 @@
 			"default": {
 				"win": "Ctrl+Seven",
 				"android": "Ctrl+Seven",
-				"mac": ["Cmd+Seven", "Ctrl+Seven"],
-				"ios": ["Cmd+Seven", "Ctrl+Seven"]
+				"mac": [
+					"Cmd+Seven",
+					"Ctrl+Seven"
+				],
+				"ios": [
+					"Cmd+Seven",
+					"Ctrl+Seven"
+				]
 			}
 		},
 		"load-editor-position-7": {
@@ -729,8 +869,14 @@
 			"default": {
 				"win": "Ctrl+Eight",
 				"android": "Ctrl+Eight",
-				"mac": ["Cmd+Eight", "Ctrl+Eight"],
-				"ios": ["Cmd+Eight", "Ctrl+Eight"]
+				"mac": [
+					"Cmd+Eight",
+					"Ctrl+Eight"
+				],
+				"ios": [
+					"Cmd+Eight",
+					"Ctrl+Eight"
+				]
 			}
 		},
 		"load-editor-position-8": {
@@ -750,8 +896,14 @@
 			"default": {
 				"win": "Ctrl+Nine",
 				"android": "Ctrl+Nine",
-				"mac": ["Cmd+Nine", "Ctrl+Nine"],
-				"ios": ["Cmd+Nine", "Ctrl+Nine"]
+				"mac": [
+					"Cmd+Nine",
+					"Ctrl+Nine"
+				],
+				"ios": [
+					"Cmd+Nine",
+					"Ctrl+Nine"
+				]
 			}
 		},
 		"load-editor-position-9": {
