@@ -1,0 +1,32 @@
+name: Build Custom Keybinds for iOS
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - ios-2.2091-port
+
+permissions:
+  contents: read
+
+jobs:
+  build-ios:
+    name: Build iOS mod
+    runs-on: macos-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Build for Geometry Dash iOS
+        id: build
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: given
+          target: iOS
+
+      - name: Upload iOS .geode
+        uses: actions/upload-artifact@v7
+        with:
+          name: CustomKeybinds-iOS-2.2091
+          path: ${{ steps.build.outputs.build-output }}/*.geode
+          if-no-files-found: error
