@@ -348,8 +348,12 @@ struct $modify(EditorUI) {
             modifiers & KeyboardModifier::Super
         );
         // Editor shortcuts are taps: send both edges through the platform dispatcher.
+        // EditorUI::keyDown consumes s_allowPassThrough, so re-arm it for keyUp too.
+        s_allowPassThrough = true;
         d->dispatchKeyboardMSG(key, true, false, timestamp);
+        s_allowPassThrough = true;
         d->dispatchKeyboardMSG(key, false, false, timestamp);
+        s_allowPassThrough = false;
         d->updateModifierKeys(shift, ctrl, alt, cmd);
     }
 
