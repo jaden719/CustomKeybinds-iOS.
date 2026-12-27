@@ -341,15 +341,16 @@ struct $modify(EditorUI) {
         auto shift = d->m_bShiftPressed;
         auto ctrl = d->m_bControlPressed;
         auto cmd = d->m_bCommandPressed;
-        d->m_bAltPressed = modifiers & KeyboardModifier::Alt;
-        d->m_bShiftPressed = modifiers & KeyboardModifier::Shift;
-        d->m_bControlPressed = modifiers & KeyboardModifier::Control;
-        d->m_bCommandPressed = modifiers & KeyboardModifier::Super;
-        this->keyDown(key, timestamp);
-        d->m_bAltPressed = alt;
-        d->m_bShiftPressed = shift;
-        d->m_bControlPressed = ctrl;
-        d->m_bCommandPressed = cmd;
+        d->updateModifierKeys(
+            modifiers & KeyboardModifier::Shift,
+            modifiers & KeyboardModifier::Control,
+            modifiers & KeyboardModifier::Alt,
+            modifiers & KeyboardModifier::Super
+        );
+        // Editor shortcuts are taps: send both edges through the platform dispatcher.
+        d->dispatchKeyboardMSG(key, true, false, timestamp);
+        d->dispatchKeyboardMSG(key, false, false, timestamp);
+        d->updateModifierKeys(shift, ctrl, alt, cmd);
     }
 
     void keyDown(enumKeyCodes key, double timestamp) {
