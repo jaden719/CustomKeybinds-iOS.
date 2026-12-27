@@ -165,13 +165,9 @@ struct $modify(UILayer) {
 
         dispatcher->updateModifierKeys(shift, ctrl, alt, cmd);
 
-        allowKeyDownThrough = true;
-        if (down) {
-            this->keyDown(key, timestamp);
-        } else {
-            this->keyUp(key, timestamp);
-        }
-        allowKeyDownThrough = false;
+        // Route synthetic shortcuts through the same dispatcher used by iOS hardware input.
+        // This reaches the active keyboard delegate instead of calling this layer directly.
+        dispatcher->dispatchKeyboardMSG(key, down, false, timestamp);
 
         dispatcher->updateModifierKeys(oShift, oCtrl, oAlt, oCmd);
 
